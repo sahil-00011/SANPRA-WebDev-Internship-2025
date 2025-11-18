@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCore Consulting</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Your own external CSS file -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-slate-200">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-indigo-600 text-white font-semibold">
+          NC
+        </span>
+        <span class="font-semibold text-lg tracking-tight">
+          NexaCore Consulting
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#services" class="hover:text-indigo-600">Services</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+        <a href="#contact"
+           class="px-4 py-2 rounded-full bg-indigo-600 text-white hover:bg-indigo-700 transition">
+          Book a Call
+        </a>
+      </div>
+
+      <button class="md:hidden inline-flex items-center justify-center p-2 rounded-md border border-slate-300 text-slate-700"
+              aria-label="Open navigation menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+             viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"
+                d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="bg-gradient-to-b from-slate-900 to-slate-800 text-white">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid gap-10 md:grid-cols-2 items-center">
+        <div>
+          <p class="text-xs uppercase tracking-[0.25em] text-indigo-300 mb-3">
+            Strategy • Operations • Growth
+          </p>
+          <h1 class="text-3xl md:text-5xl font-semibold leading-tight mb-4">
+            Unlock smarter decisions with expert business consulting.
+          </h1>
+          <p class="text-sm md:text-base text-slate-200 mb-8">
+            NexaCore Consulting partners with small and mid-sized businesses to
+            improve processes, build clear strategies, and drive sustainable growth.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 sm:items-center">
+            <a href="#contact"
+               class="btn-primary">
+              Schedule a free consultation
+            </a>
+            <a href="#services"
+               class="text-sm text-slate-200 hover:text-white underline underline-offset-4">
+              See how we can help
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-2 gap-4 max-w-md text-sm">
+            <div>
+              <p class="text-2xl font-semibold">40+</p>
+              <p class="text-slate-300">Businesses supported</p>
+            </div>
+            <div>
+              <p class="text-2xl font-semibold">25%</p>
+              <p class="text-slate-300">Avg. efficiency gain</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="bg-white/5 border border-white/15 rounded-2xl p-6 md:p-8 shadow-xl">
+          <h2 class="text-lg font-semibold mb-3">Quick snapshot</h2>
+          <ul class="space-y-2 text-sm">
+            <li class="flex gap-3">
+              <span class="badge-step">1</span>
+              <p class="text-slate-200 text-xs">
+                Understand your current challenges and goals.
+              </p>
+            </li>
+            <li class="flex gap-3">
+              <span class="badge-step">2</span>
+              <p class="text-slate-200 text-xs">
+                Design a simple, practical action plan.
+              </p>
+            </li>
+            <li class="flex gap-3">
+              <span class="badge-step">3</span>
+              <p class="text-slate-200 text-xs">
+                Support you through implementation and tracking.
+              </p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-14 md:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <header class="text-center max-w-2xl mx-auto mb-10">
+          <h2 class="text-2xl md:text-3xl font-semibold mb-3">Our core services</h2>
+          <p class="text-sm md:text-base text-slate-600">
+            Simple, focused offerings designed for growing businesses.
+          </p>
+        </header>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="card">
+            <h3 class="card-title">Business Strategy</h3>
+            <p class="card-text">
+              Define where you want to go and build a clear, realistic plan
+              to get there.
+            </p>
+            <ul class="card-list">
+              <li>• Goal & KPI definition</li>
+              <li>• Market positioning</li>
+              <li>• Growth roadmaps</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Process Improvement</h3>
+            <p class="card-text">
+              Streamline daily operations and remove bottlenecks that slow
+              your team down.
+            </p>
+            <ul class="card-list">
+              <li>• Workflow mapping</li>
+              <li>• Efficiency analysis</li>
+              <li>• SOP documentation</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Digital Enablement</h3>
+            <p class="card-text">
+              Use the right tools and simple automation to support your work.
+            </p>
+            <ul class="card-list">
+              <li>• Tool selection support</li>
+              <li>• Basic automation ideas</li>
+              <li>• Implementation guidance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-14 md:py-20">
+      <div class="max-w-6xl mx-auto px-4 grid gap-10 md:grid-cols-2 items-center">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-semibold mb-4">Why teams choose NexaCore.</h2>
+          <p class="text-sm md:text-base text-slate-600 mb-4">
+            We focus on clarity, simplicity, and action. No heavy jargon or
+            hundred-page reports — just what you need to move forward.
+          </p>
+          <p class="text-sm md:text-base text-slate-600 mb-6">
+            You get a partner who listens, asks the right questions, and
+            helps you make confident decisions.
+          </p>
+        </div>
+
+        <div class="space-y-4 text-sm">
+          <div class="flex gap-3">
+            <div class="point-dot"></div>
+            <div>
+              <h3 class="font-semibold mb-1">Practical recommendations</h3>
+              <p class="text-xs md:text-sm text-slate-600">
+                Every suggestion is small, realistic, and possible with your
+                current team and resources.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="point-dot"></div>
+            <div>
+              <h3 class="font-semibold mb-1">Transparent communication</h3>
+              <p class="text-xs md:text-sm text-slate-600">
+                You always know what we are doing, why, and what comes next.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div class="point-dot"></div>
+            <div>
+              <h3 class="font-semibold mb-1">Flexible engagements</h3>
+              <p class="text-xs md:text-sm text-slate-600">
+                Short workshops, monthly support, or project-based work —
+                we fit your needs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-14 md:py-20 bg-slate-900 text-white">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="bg-slate-900 rounded-2xl border border-slate-700 p-8 md:p-10 grid gap-8 md:grid-cols-2 items-center">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold mb-3">Ready to talk?</h2>
+            <p class="text-sm md:text-base text-slate-200 mb-4">
+              Share a few details and we’ll respond with suggested next steps
+              and a possible time for a call.
+            </p>
+          </div>
+
+          <form class="space-y-4 text-sm">
+            <div>
+              <label for="name" class="block text-xs uppercase tracking-wide mb-1">Name</label>
+              <input id="name" type="text" required
+                     class="w-full rounded-lg border border-slate-600 bg-slate-900/60 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label for="email" class="block text-xs uppercase tracking-wide mb-1">Email</label>
+              <input id="email" type="email" required
+                     class="w-full rounded-lg border border-slate-600 bg-slate-900/60 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label for="message" class="block text-xs uppercase tracking-wide mb-1">Message</label>
+              <textarea id="message" rows="3"
+                        class="w-full rounded-lg border border-slate-600 bg-slate-900/60 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full">
+              Send message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-xs flex flex-col md:flex-row items-center justify-between gap-3 text-slate-500">
+      <p>© 2025 NexaCore Consulting. All rights reserved.</p>
+      <p>Mini Project – T1 Responsive Corporate Landing Page.</p>
+    </div>
+  </footer>
+</body>
+</html>
