@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Progress Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dynamic Progress Bar</h1>
+
+        <div class="progress-container">
+            <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <p class="progress-text">
+            Current Progress: <span id="progressValue">0%</span>
+        </p>
+
+        <hr>
+
+        <div class="input-control">
+            <label for="inputPercentage">Set Percentage (0 - 100):</label>
+            <input 
+                type="number" 
+                id="inputPercentage" 
+                min="0" 
+                max="100" 
+                value="0"
+                oninput="updateProgressFromInput(this.value)" 
+            >
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

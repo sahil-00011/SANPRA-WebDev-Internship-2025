@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* --- Progress Bar Styles --- */
+.progress-container {
+    background-color: #e0e0e0;
+    border-radius: 15px;
+    height: 30px;
+    margin: 20px 0;
+    overflow: hidden; /* Important to keep the inner bar rounded */
+}
+
+.progress-bar {
+    /* Initial state and core styling */
+    height: 100%;
+    width: 0%; /* Start at 0 */
+    background: linear-gradient(to right, #4CAF50, #8BC34A); /* Nice green gradient */
+    border-radius: 15px;
+    
+    /* THE KEY TO ANIMATION: CSS TRANSITION */
+    /* Smoothly transition the 'width' property over 1 second */
+    transition: width 1s ease-in-out; 
+}
+
+/* --- Input and Text Styles --- */
+.progress-text {
+    font-size: 1.2em;
+    color: #555;
+    font-weight: bold;
+}
+
+#progressValue {
+    color: #4CAF50;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 30px 0;
+}
+
+.input-control {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.input-control label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+#inputPercentage {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    text-align: center;
+    box-sizing: border-box;
+}

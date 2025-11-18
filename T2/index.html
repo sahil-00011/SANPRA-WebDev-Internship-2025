@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T2 - Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <header class="quiz-header">
+      <h1>JavaScript Basics Quiz</h1>
+      <p class="subtitle">Test your knowledge of core JS concepts.</p>
+    </header>
+
+    <!-- Quiz screen -->
+    <main id="quiz-screen">
+      <div class="quiz-meta">
+        <p id="question-counter">Question 1 of 5</p>
+        <p id="score-preview">Score: 0</p>
+      </div>
+
+      <section class="question-box">
+        <h2 id="question-text">Question text goes here</h2>
+        <ul id="options-list" class="options-list">
+          <!-- Options injected by JS -->
+        </ul>
+      </section>
+
+      <div class="controls">
+        <button id="next-btn" class="btn primary">Next</button>
+      </div>
+    </main>
+
+    <!-- Result screen -->
+    <section id="result-screen" class="hidden">
+      <h2>Your Result</h2>
+      <p id="final-score" class="final-score"></p>
+
+      <h3>Review Answers</h3>
+      <ol id="answer-review" class="answer-review">
+        <!-- Filled by JS -->
+      </ol>
+
+      <button id="restart-btn" class="btn secondary">Restart Quiz</button>
+    </section>
+
+    <footer class="quiz-footer">
+      <p>T2 – Interactive Quiz Application • Focus on DOM Manipulation</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

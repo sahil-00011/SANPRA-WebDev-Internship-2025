@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T3 – Dynamic Content Card Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div>
+        <h1>PhotoStream Cards</h1>
+        <p class="subtitle">
+          Dynamic cards loaded from a public REST API (JSONPlaceholder).
+        </p>
+      </div>
+      <div class="header-actions">
+        <button id="reload-btn" class="btn primary">Reload Cards</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Status: loading / error messages -->
+      <section id="status" class="status hidden"></section>
+
+      <!-- Card grid -->
+      <section id="card-grid" class="card-grid">
+        <!-- Cards will be injected here using JavaScript -->
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>T3 – Dynamic Content Card Viewer (API) • Focus on fetch() + DOM manipulation</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
